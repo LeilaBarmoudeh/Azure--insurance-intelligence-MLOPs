@@ -91,24 +91,24 @@ The architecture is being implemented incrementally. Components beyond the curre
 
 ## 5. Technology Stack
 
-| Technology | Purpose | Status |
-|---|---|---|
-| Microsoft Azure | Cloud infrastructure | In use |
-| Azure Databricks | Data processing and analytics | In use |
-| Unity Catalog | Data organization and governance | In use |
-| Delta Lake | Reliable table storage and versioning | In use |
-| Python | Data processing and machine learning | In use |
-| PySpark | Distributed data processing | In use |
-| SQL | Data querying and transformation | In use |
-| GitHub | Version control | In use |
-| dbt | Data transformation and testing | Planned |
-| MLflow | Experiment tracking and model management | Planned |
-| Scikit-learn | Predictive modeling | Planned |
-| XGBoost | Predictive modeling | Planned |
-| pytest | Automated software testing | Planned |
-| GitHub Actions | CI/CD | Planned |
-| Power BI | Business intelligence | Planned |
-| Databricks Jobs | Workflow orchestration | Planned |
+| Technology | Purpose | 
+|---|---|
+| Microsoft Azure | Cloud infrastructure |
+| Azure Databricks | Data processing and analytics |
+| Unity Catalog | Data organization and governance |
+| Delta Lake | Reliable table storage and versioning |
+| Python | Data processing and machine learning | 
+| PySpark | Distributed data processing | 
+| SQL | Data querying and transformation | 
+| GitHub | Version control | 
+| dbt | Data transformation and testing | 
+| MLflow | Experiment tracking and model management | 
+| Scikit-learn | Predictive modeling |
+| XGBoost | Predictive modeling | 
+| pytest | Automated software testing | 
+| GitHub Actions | CI/CD | 
+| Power BI | Business intelligence | 
+| Databricks Jobs | Workflow orchestration | 
 
 ## 6. Data Architecture
 
