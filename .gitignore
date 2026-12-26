@@ -221,3 +221,54 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Raw and processed data
+data/
+*.csv
+*.parquet
+*.delta
+
+# Generated outputs
+outputs/
+artifacts/
+logs/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.azure/
+.databrickscfg
+*.pem
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# dbt
+target/
+dbt_packages/
+
+# Local IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
