@@ -160,3 +160,48 @@ A defect should only be closed after its corrective action has been verified.
 | Version | Date | Description |
 |---|---|---|
 | 0.1 | 2026-12-26 | Initial defect and issue log |
+
+
+### DQ-002 – Inconsistent Policy Count Definition
+
+- **Component:** Business Rule Validation
+- **Affected variable:** num_policiesC
+- **Affected rule:** BR-DQ-003
+- **Severity:** Medium (provisional)
+- **Status:** Open – mitigated
+
+**Description**
+
+The original dataset documentation describes the variable as the total number of insurance policies held by a customer. However, the observed data contain only two distinct values.
+
+| Value | Frequency |
+|---|---:|
+| 0 | 23,290 |
+| 1 | 99,645 |
+| Total | 122,935 |
+
+**Impact**
+
+The original minimum policy count rule failed for all 122,935 records.
+
+**Root Cause Assessment**
+
+An inconsistency exists between the documented variable definition and the observed encoding. The exact business meaning remains unresolved.
+
+**Corrective Action**
+
+- Deactivate BR-DQ-003 while preserving its definition for traceability.
+- Introduce a provisional binary domain validation rule.
+- Preserve the original source values.
+- Exclude the variable from predictive feature engineering until its meaning is clarified.
+
+**Resolution Criteria**
+
+Confirm the business meaning of the observed values through reliable source documentation or clarification from the dataset authors.
+
+**References**
+
+- https://doi.org/10.17632/vfchtm5y7j.1
+- https://doi.org/10.1016/j.dib.2021.107639
+
+
