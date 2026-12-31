@@ -245,6 +245,7 @@ __pycache__/
 .coverage
 htmlcov/
 
+
 # Credentials and secrets
 .env
 .env.*
@@ -272,3 +273,17 @@ dbt_packages/
 .DS_Store
 Thumbs.db
 
+
+# Local Spark artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Local development environment
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Diagnostic files
+spark_test_log.txt
+*.log
